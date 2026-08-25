@@ -1,4 +1,4 @@
-package pe.gob.ministeriopublico.backend;
+package pe.gob;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
